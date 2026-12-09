@@ -1,7 +1,7 @@
 #BlueJ class context
-#Wed Dec 09 06:56:47 CST 2026
+#Wed Dec 09 07:16:04 CST 2026
 comment0.target=Question
-comment0.text=\n stores each question individually, shuffles them, and checls\n the answers\n\n @author (Akshara N)\n @version (12/09/2026)\n
+comment0.text=\n As required, this is the comment that confirms the first\n pillar of OOP, Encapsulation\n private instance variables prevent other classes from accessing\n or modifying another question.\n public methods -> access modifiers to this information\n
 comment1.params=question choices correctAnswer
 comment1.target=Question(java.lang.String, java.lang.String[], int)
 comment1.text=\n @param question the text of the question\n @param choices the array of possible answers\n @param correctAnswer -> index of the correct answer\n

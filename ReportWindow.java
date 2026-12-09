@@ -22,6 +22,9 @@ import java.util.ArrayList;
  * @author (Akshara)
  * @version (12/08/2026)
  */
+//The third pillar of OOP is Inheritance.
+// ReportWindow inherits from JFrame, allowing it to reuse
+// methods like setTitle() and setSize()
 public class ReportWindow extends JFrame
 {
     /**

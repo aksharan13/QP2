@@ -1,7 +1,7 @@
 #BlueJ class context
-#Wed Dec 09 06:53:08 CST 2026
+#Wed Dec 09 07:15:56 CST 2026
 comment0.target=DataAnalyzer
-comment0.text=\n Write a description of class DataAnalyzer here.\n\n @author (Akshara)\n @version (12/09/2026)\n
+comment0.text=\ The second pillar of OOP is abstraction. The DataAnalyzer class\n hides the implementation of all the calculations behind the methods\n that other classes can call w/o knowing how the calculations are\n actually performed.\n
 comment1.params=entries
 comment1.target=DataAnalyzer(java.util.ArrayList)
 comment1.text=\n constructs DataAnalyzer object using data entries\n @param entries the Arraylist containing daily data obersvations\n

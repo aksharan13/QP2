@@ -21,6 +21,10 @@ public class GraphPanel extends JPanel
         setBackground(Color.WHITE);
     }
     @Override
+    // The fourth and final pillar of OOP is Polymorphism
+    // overrides the inherited paintComponent() method
+    // to provide the implementation of drawing custom scatterplots
+    // instead of the default look of the graph panels
     public void paintComponent(Graphics g)
     {
         super.paintComponent(g);

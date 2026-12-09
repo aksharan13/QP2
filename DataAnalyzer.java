@@ -5,6 +5,11 @@ import java.util.ArrayList;
  * @author (Akshara)
  * @version (12/09/2026)
  */
+/** The second pillar of OOP is abstraction. The DataAnalyzer class
+ * hides the implementation of all the calculations behind the methods
+ * that other classes can call w/o knowing how the calculations are
+ * actually performed.
+ */
 
 public class DataAnalyzer
 {

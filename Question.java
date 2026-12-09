@@ -6,7 +6,13 @@ import java.util.Random;
  * @author (Akshara N)
  * @version (12/09/2026)
  */
-
+/**
+ * As required, this is the comment that confirms the first
+ * pillar of OOP, Encapsulation
+ * private instance variables prevent other classes from accessing
+ * or modifying another question.
+ * public methods -> access modifiers to this information
+ */
 public class Question
 {
     private String question;
