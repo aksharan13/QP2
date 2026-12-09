@@ -1,0 +1,23 @@
+#BlueJ class context
+#Wed Dec 09 06:53:08 CST 2026
+comment0.target=DataAnalyzer
+comment0.text=\n Write a description of class DataAnalyzer here.\n\n @author (Akshara)\n @version (12/09/2026)\n
+comment1.params=entries
+comment1.target=DataAnalyzer(java.util.ArrayList)
+comment1.text=\n constructs DataAnalyzer object using data entries\n @param entries the Arraylist containing daily data obersvations\n
+comment2.params=entry
+comment2.target=boolean validScore(DailyEntry)
+comment3.params=entry
+comment3.target=boolean isControl(DailyEntry)
+comment4.target=double controlAverage()
+comment4.text=\n how i calculated the control\: \n Leeper, T.J. (2020) \u201CRaising the floor or closing the gap? How media choice and media content \n impact political knowledge,\u201D Political Communication, 37(5), pp. 719\u2013740.\n Available at\: https\://doi.org/10.1080/10584609.2020.1753866.\n
+comment5.target=int controlCount()
+comment6.params=entry variable
+comment6.target=int getValue(DailyEntry, java.lang.String)
+comment7.params=entry variable
+comment7.target=boolean validValue(DailyEntry, java.lang.String)
+comment8.params=variable
+comment8.target=int observationCount(java.lang.String)
+comment9.params=variable
+comment9.target=int maximum(java.lang.String)
+numComments=10

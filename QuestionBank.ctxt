@@ -1,0 +1,15 @@
+#BlueJ class context
+#Wed Dec 09 06:56:50 CST 2026
+comment0.target=QuestionBank
+comment0.text=\n Quiz bank for the five question quiz, with questions selected\n using the Random class\n\n @author (Akshara Nair)\n @version (12/08/2026)\n
+comment1.target=QuestionBank()
+comment2.params=question
+comment2.target=void addQuestion(Question)
+comment3.params=question a b c d answer
+comment3.target=void addQuestion(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, int)
+comment4.target=void populate()
+comment5.target=void loadUsedQuestions()
+comment6.target=void saveUsedQuestions()
+comment7.target=java.util.ArrayList getRandomQuestions()
+comment8.target=int getQuestionCount()
+numComments=9

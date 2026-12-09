@@ -1,0 +1,9 @@
+#BlueJ class context
+#Wed Dec 09 06:53:08 CST 2026
+comment0.target=GraphPanel
+comment0.text=\n @author (Akshara Nair)\n @date (12/08/2026)\n
+comment1.params=entries analyzer variable
+comment1.target=GraphPanel(java.util.ArrayList, DataAnalyzer, java.lang.String)
+comment2.params=g
+comment2.target=void paintComponent(java.awt.Graphics)
+numComments=3

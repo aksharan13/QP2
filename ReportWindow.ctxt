@@ -1,0 +1,8 @@
+#BlueJ class context
+#Wed Dec 09 06:53:08 CST 2026
+comment0.target=ReportWindow
+comment0.text=\n ReportWindow Class to display the graph reports from the\n Global Awareness Tracker\n\n @author (Akshara)\n @version (12/08/2026)\n
+comment1.params=entries analyzer
+comment1.target=ReportWindow(java.util.ArrayList, DataAnalyzer)
+comment1.text=\n constructs report window\n @param entries the ArrayList containing daily recorded data\n @param analyzer the DataAnalyzer used to calculate the final stats\n
+numComments=2

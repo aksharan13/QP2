@@ -1,0 +1,14 @@
+#BlueJ class context
+#Wed Dec 09 06:52:57 CST 2026
+comment0.target=DailyEntry
+comment0.text=\n Class for the daily observational data inputted by the user, \n and later stored\n\n @author (Akshara Nair)\n @version (12/09/2026)\n
+comment1.params=date newsMinutes researchMinutes articlesRead newsSource confidence quizScore
+comment1.target=DailyEntry(java.lang.String, int, int, int, java.lang.String, int, int)
+comment2.target=java.lang.String getDate()
+comment3.target=int getNewsMinutes()
+comment4.target=int getResearchMinutes()
+comment5.target=int getArticlesRead()
+comment6.target=java.lang.String getNewsSource()
+comment7.target=int getConfidence()
+comment8.target=int getQuizScore()
+numComments=9

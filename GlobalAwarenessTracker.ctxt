@@ -1,0 +1,19 @@
+#BlueJ class context
+#Wed Dec 09 06:56:50 CST 2026
+comment0.target=GlobalAwarenessTracker
+comment0.text=\n @author (Akshara Nair)\n @date (12/8/2026)\n
+comment1.params=args
+comment1.target=void main(java.lang.String[])
+comment2.target=GlobalAwarenessTracker()
+comment2.text=\n constructs the GlobalAwarenessTracker object\n
+comment3.target=void loadData()
+comment3.text=\n Scanner class for the data CSV file\n
+comment4.params=value
+comment4.target=int parseValue(java.lang.String)
+comment4.text=\n @param String converted\n @return -1 means value is missing\n @throws Exception if value is not an integer\n
+comment5.target=void createGUI()
+comment6.target=void takeQuiz()
+comment7.params=entry
+comment7.target=boolean saveEntry(DailyEntry)
+comment8.target=void showReport()
+numComments=9
